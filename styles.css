@@ -840,6 +840,15 @@ main p.eyebrow,
   background: linear-gradient(180deg, rgba(0, 0, 0, 0.42), rgba(0, 0, 0, 0.88));
 }
 
+
+.closing.section-dark {
+  background: #181818;
+}
+
+.closing.section-dark::before {
+  display: none;
+}
+
 .closing-content {
   position: relative;
   z-index: 2;
